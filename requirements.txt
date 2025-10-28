@@ -1,0 +1,7 @@
+IPython
+joblib
+numpy
+pandas
+scikit-learn
+scipy
+xgboost
